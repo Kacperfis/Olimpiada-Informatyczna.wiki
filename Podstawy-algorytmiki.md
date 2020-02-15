@@ -1,5 +1,7 @@
 
 # POZIOM 1
+***
+
 ## Przeszukiwanie kompletne
 
 * https://codeforces.com/contest/1208/problem/B
