@@ -272,7 +272,7 @@
 
 # STRUKTURY DANYCH III
 
-## Drzewo przedziałowe przedział - przedział
+## Drzewo przedziałowe przedział-przedział
 
 * https://szkopul.edu.pl/problemset/problem/VYTSyRwgdwmLf56i_ffWGB0L/site/?key=statement
 [Implementacja](https://csacademy.com/code/p9Jd5yil/)
