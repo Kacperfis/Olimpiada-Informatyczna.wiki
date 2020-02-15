@@ -23,3 +23,29 @@
 
 * https://szkopul.edu.pl/problemset/problem/ODAIZNC4zoumbGfHAgUTnR_W/site/?key=statement
  [Implementacja](https://csacademy.com/code/iB80o54i/)
+
+## Programowanie dynamiczne I
+
+* https://sio2.mimuw.edu.pl/c/przykladowe-zadania/p/fib/
+ [Implementacja](https://csacademy.com/code/0W25QuQY/)
+
+## Podstawy matematyki I
+
+### Zadania matematyczne I
+
+* https://atcoder.jp/contests/abc135/tasks/abc135_a
+[Implementacja ](https://csacademy.com/code/oYf92CV9/)
+
+* https://codeforces.com/contest/252/problem/A
+[Implementacja](https://csacademy.com/code/LFEYIB6j/)
+
+* https://szkopul.edu.pl/problemset/problem/C-avIJ9h36gThNQUOeaYwAD9/site/?key=statement
+[Implementacja](https://csacademy.com/code/xBlJ6PKY/)
+
+### Kombinatoryka I
+
+* https://szkopul.edu.pl/problemset/problem/UU2Uj-barjiONnRxd9aEVoDj/site/?key=statement
+[Implementacja](https://csacademy.com/code/SYbuLwWs/)
+
+
+
