@@ -57,5 +57,94 @@
 [Implementacja ](https://csacademy.com/code/p7bHpemw/)
 
 
+# POZIOM 2
+***
+
+# STRATEGIE PROJEKTOWANIA ALGORYTMÓW I
+
+## Przeszukiwanie kompletne II
+
+### Po podzbiorach
+
+* https://szkopul.edu.pl/problemset/problem/PCtteC6gKwc2ZikW8nUZzfyh/site/?key=statement
+[Implementacja](https://csacademy.com/code/GN7jyDtX/)
+
+## Programowanie zachłanne II
+* https://szkopul.edu.pl/problemset/problem/hHghJH9Gn3MIw9n7MTHOi7CI/site/?key=statement
+[Implementacja](https://csacademy.com/code/qjfw1wVL/)
+
+* https://atcoder.jp/contests/abc136/tasks/abc136_c
+[Implementacja](https://csacademy.com/code/loDGmDUr/)
+
+* https://atcoder.jp/contests/abc125/tasks/abc125_d
+[Implementacja](https://csacademy.com/code/ImqXlGqi/)
+
+* https://szkopul.edu.pl/problemset/problem/duYldVfmGCPV8_wUHyuvVKBU/site/?key=statement
+[Implementacja](https://csacademy.com/code/rJnfjriQ/)
+
+## Programowanie dynamiczne II 
+
+### Spójny podciąg o największej Sumie
+* http://ki.staszic.waw.pl/task.php?name=suma 
+[Implementacja](https://csacademy.com/code/IM3ZcHln/)
+
+# TECHNIKI OPTYMALIZACJI I
+
+## Wyszukiwanie binarne
+
+* https://szkopul.edu.pl/problemset/problem/SqnOvjVqKup1DdvOx0yBuE_m/site/?key=statement
+[Implementacja](https://csacademy.com/code/tbRIV9bz/)
+
+* http://ki.staszic.waw.pl/task.php?name=aproksymacja1
+[Implementacja](https://csacademy.com/code/14NHNHey/)
+
+* http://ki.staszic.waw.pl/task.php?name=zol
+[Implementacja](https://csacademy.com/code/Kbx2qWi8/)
+
+## Gąsienica i dwa wskaźniki
+
+* https://szkopul.edu.pl/problemset/problem/e5LK9PxWitOX0_1ujs123Gjq/site/?key=statement
+[Implementacja](https://csacademy.com/code/Vj87p6IK/)
+
+* https://szkopul.edu.pl/problemset/problem/PkTF14jvku5zpYrLP371owV-/site/?key=statement
+[Implementacja](https://csacademy.com/code/JNVspyct/)
+
+* https://szkopul.edu.pl/problemset/problem/zsYBIvaS8KZjuuS7f0ZlmtUn/site/?key=statement
+[Implementacja](https://csacademy.com/code/yI2EdObG/)
+
+* https://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/sma/
+[Implementacja](https://csacademy.com/code/hjoefn7t/)
+
+## Tablicowanie
+
+* https://szkopul.edu.pl/problemset/problem/MAWN1VdLdXO29VvrVYuYxQyw/site/?key=statement
+[Implementacja](https://csacademy.com/code/Ird4sPef/)
+
+* https://szkopul.edu.pl/problemset/problem/xzrTLNvFsWiNDkZ8Wak2vCAC/site/?key=statement
+[Implementacja](https://csacademy.com/code/WbtpskNH/)
+
+* https://szkopul.edu.pl/problemset/problem/wm8QSdwIvTVCvh0HlrY6PjCy/site/?key=statement
+[Implementacja](https://csacademy.com/code/1eBV0TI7/)
+
+* https://szkopul.edu.pl/problemset/problem/JEKO10jcg5Ihy5vmzx8IEjav/site/?key=statement
+[Implementacja](https://csacademy.com/code/lctBEybl/)
+
+## Szybkie potęgowanie
+
+* https://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/kro/
+[Implementacja](https://csacademy.com/code/i5wrymZc/)
+
+# STRUKTURY DANYCH I
+
+## Struktury prefiksowe i sufiksowe
+
+* https://szkopul.edu.pl/problemset/problem/0QusZwo2JAyvhPj1JIKRc8H7/site/?key=statement
+[Implementacja](https://csacademy.com/code/LD48cZiL/)
+
+* https://szkopul.edu.pl/problemset/problem/HdC38DC4WbFRlJT34uLpWE27/site/?key=statement
+[Implementacja](https://csacademy.com/code/QAQu0rJ9/)
+
+# POZIOM 3
+***
 
 
