@@ -85,7 +85,7 @@
 ## Programowanie dynamiczne II 
 
 ### Spójny podciąg o największej Sumie
-* http://ki.staszic.waw.pl/task.php?name=suma 
+* http://ki.staszic.waw.pl/task.php?name=suma
 [Implementacja](https://csacademy.com/code/IM3ZcHln/)
 
 # TECHNIKI OPTYMALIZACJI I
