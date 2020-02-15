@@ -148,6 +148,24 @@
 * https://szkopul.edu.pl/problemset/problem/HdC38DC4WbFRlJT34uLpWE27/site/?key=statement
 [Implementacja](https://csacademy.com/code/QAQu0rJ9/)
 
+# MATEMATYKA II
+[Dodatkowe zadania]:
+
+* https://atcoder.jp/contests/abc144/tasks/abc144_a
+* https://atcoder.jp/contests/abc145/tasks/abc145_a
+* https://atcoder.jp/contests/abc144/tasks/abc144_b
+* https://atcoder.jp/contests/abc138/tasks/abc138_b
+* https://atcoder.jp/contests/abc101/tasks/abc101_b
+* https://atcoder.jp/contests/abc136/tasks/abc136_b
+* https://atcoder.jp/contests/abc100/tasks/abc100_b
+* https://atcoder.jp/contests/abc137/tasks/abc137_b
+* https://atcoder.jp/contests/abc141/tasks/abc141_c
+* https://atcoder.jp/contests/abc133/tasks/abc133_c
+* https://atcoder.jp/contests/abc141/tasks/abc141_d
+* https://atcoder.jp/contests/abc143/tasks/abc143_d
+* https://atcoder.jp/contests/abc139/tasks/abc139_d
+* https://atcoder.jp/contests/abc131/tasks/abc131_c
+
 ***
 
 # POZIOM 3
