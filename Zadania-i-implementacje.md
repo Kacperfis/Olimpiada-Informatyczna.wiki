@@ -1,4 +1,6 @@
+
 #PODSTAWY ALGORYTMIKI
+
 # POZIOM 1
 ## Przeszukiwanie kompletne
 
