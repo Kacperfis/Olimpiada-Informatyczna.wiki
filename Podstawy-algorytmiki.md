@@ -2,6 +2,8 @@
 # POZIOM 1
 ***
 
+# STRATEGIE PROJEKTOWANIA ALGORYTMÓW I
+
 ## Przeszukiwanie kompletne
 
 * https://codeforces.com/contest/1208/problem/B
@@ -29,6 +31,8 @@
 * https://sio2.mimuw.edu.pl/c/przykladowe-zadania/p/fib/
  [Implementacja](https://csacademy.com/code/0W25QuQY/)
 
+# MATEMATYKA I
+
 ## Podstawy matematyki I
 
 ### Zadania matematyczne I
@@ -46,6 +50,12 @@
 
 * https://szkopul.edu.pl/problemset/problem/UU2Uj-barjiONnRxd9aEVoDj/site/?key=statement
 [Implementacja](https://csacademy.com/code/SYbuLwWs/)
+
+### Teoria liczb I
+
+*https://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/roz/
+[Implementacja ](https://csacademy.com/code/p7bHpemw/)
+
 
 
 
