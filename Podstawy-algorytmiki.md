@@ -53,7 +53,7 @@
 
 ### Teoria liczb I
 
-*https://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/roz/
+* https://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/roz/
 [Implementacja ](https://csacademy.com/code/p7bHpemw/)
 
 
@@ -146,5 +146,86 @@
 
 # POZIOM 3
 ***
+# STRATEGIE PROJEKTOWANIA ALGORYTMÓW III
+
+## Programowanie dynamiczne III
+
+* https://szkopul.edu.pl/problemset/problem/ex8U04OQav3BWcaH7wCtK-_b/site/?key=statement
+[Implementacja](https://csacademy.com/code/QJrfc93Q/)
+
+* https://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/pir/
+[Implementacja ](https://csacademy.com/code/y0wOo0mG/)
+
+* https://szkopul.edu.pl/problemset/problem/4mifOXpNfD8knfv6aU62MQ_r/site/?key=statement
+[Implementacja](https://csacademy.com/code/gWCOGVmQ/)
+
+* https://pl.spoj.com/problems/ROZ/
+[Implementacja](https://csacademy.com/code/mCznyIET/)
+
+* https://ki.staszic.waw.pl/task.php?name=klawiatura
+[Implementacja](https://csacademy.com/code/ZiqaN61K/)
+
+* https://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/dia/
+[Implementacja](https://csacademy.com/code/6uOPyjoy/)
+
+* https://ki.staszic.waw.pl/task.php?name=narciarze
+[Implementacja](https://csacademy.com/code/bhxO1Jne/)
+
+* https://pl.spoj.com/problems/ETI07F1/
+[Implementacja](https://csacademy.com/code/uMauRbc4/)
+
+* https://szkopul.edu.pl/problemset/problem/5BwD26NEDhLd9c6ypF5zJfUt/site/?key=statement&fbclid=IwAR2sO9Kwq0jS25iBaHmyL452KHuJZj-k8PtQ8pVN4hk5KLqV9bxpQEN83eM
+[Implementacja](https://csacademy.com/code/tt7kPAb1/)
+
+# TECHNIKI OPTYMALIZACJI II
+
+## Kolejka K-max, Stos jednomonotoniczności
+
+* https://szkopul.edu.pl/problemset/problem/6sGsrkO-SrmtogJ7u3RIOj3f/site/?key=statement 
+[Implementacja](https://csacademy.com/code/lSzDUJGe/)
+
+* https://szkopul.edu.pl/problemset/problem/4ZH1h7Wr18Yb7B0L7ym_Km0L/site/?key=statement
+[Implementacja](https://csacademy.com/code/0xY1tEDg/)
+
+# STRUKTURY DANYCH II
+
+## Drzewo przedziałowe przedział-punkt / punkt-przedział
+
+* https://pl.spoj.com/problems/LIKEHELL/
+[Implementacja](https://csacademy.com/code/h9VCHnKJ/)
+
+# TEORIA GRAFÓW I
+
+## DFS & BFS
+
+* https://ki.staszic.waw.pl/task.php?name=krol
+[Implementacja ](https://csacademy.com/code/rWnaNoBn/)
+
+* https://szkopul.edu.pl/problemset/problem/RKzLhsYuZBU0mnGt_kXeixFR/site/?key=statement
+[Implementacja](https://csacademy.com/code/5bDoKx03/)
+
+## Sortowanie topologiczne
+
+* https://pl.spoj.com/problems/TOPSORTL/
+[Implementacja](https://csacademy.com/code/2WBX3wup/)
+
+## Dijkstra
+
+* https://pl.spoj.com/problems/DIJKSTRA/
+[Implementacja](https://csacademy.com/code/9FT8xxwn/)
+
+* https://szkopul.edu.pl/problemset/problem/l8-ujU0a7HQFxy8UY32B4Kk_/site/?key=statement
+[Implementacja](https://csacademy.com/code/MzVbv083/)
+
+## Dp na drzewie
+
+* https://szkopul.edu.pl/problemset/problem/jgCcEjQu3kdpM4BmxA6GujfX/site/?key=statement
+[Implementacja](https://csacademy.com/code/TWHXO4dT/)
+
+# POZIOM 4
+***
+
+
+
 
 
