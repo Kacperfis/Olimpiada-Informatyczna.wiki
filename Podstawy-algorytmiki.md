@@ -234,8 +234,109 @@
 # POZIOM 4
 
 ***
+# STRATEGIE PROJEKTOWANIA ALGORYTMÓW IV
 
+## Programowanie dynamiczne IV
 
+* https://ki.staszic.waw.pl/task.php?name=gra
+[Implementacja](https://csacademy.com/code/5dreuq1e/)
 
+# TECHNIKI OPTYMALIZACYJNE III
 
+## Równoległe wyszukiwanie binarne
 
+* https://agc002.contest.atcoder.jp/tasks/agc002_d
+[Implementacja](https://csacademy.com/code/zuMrykKa/)
+
+* https://szkopul.edu.pl/problemset/problem/czzVm7v3I58TnPHzBgWiyELT/site/?key=statement
+[Implementacja](https://csacademy.com/code/IiHVOUqY/)
+
+# STRUKTURY DANYCH III
+
+## Drzewo przedziałowe przedział - przedział
+
+* https://szkopul.edu.pl/problemset/problem/VYTSyRwgdwmLf56i_ffWGB0L/site/?key=statement
+[Implementacja](https://csacademy.com/code/p9Jd5yil/)
+
+## Struktura zbiorów rozłącznych DSU
+
+* https://ki.staszic.waw.pl/task.php?name=tunele
+[Implementacja](https://csacademy.com/code/67Jpgl7j/)
+
+* https://ki.staszic.waw.pl/task.php?name=kolonie
+[Implementacja](https://csacademy.com/code/SZQ72rSv/)
+
+# ALGORYTMY TEKSTOWE I
+
+## KMP
+
+* https://ki.staszic.waw.pl/task.php?name=kmp
+[Implementacja](https://csacademy.com/code/XKy1mRmj/)
+
+## Hasze
+
+* https://ki.staszic.waw.pl/task.php?name=podwojnepodslowa
+[Implementacja](https://csacademy.com/code/GE7WiIjK/)
+
+## Manacher
+
+* https://sio2.staszic.waw.pl/c/algorytmy-zaawansowane-201819/p/man/
+[Implementacja](https://csacademy.com/code/v592xDX4/)
+
+# GEOMETRIA
+
+## Otoczka wypukła
+
+* https://ki.staszic.waw.pl/task.php?name=punkty
+[Implementacja](https://csacademy.com/code/gYrnoVVi/)
+
+## Zamiatanie
+
+--wkrótce
+
+# TEORIA GRAFÓW II
+
+## Silnie spójne składowe
+
+* https://szkopul.edu.pl/problemset/problem/aKKSmtjWTtDOEHDqnmQ3-eAA/site/?key=statement
+[Implementacja](https://csacademy.com/code/f1lTH0rj/)
+
+## LCA
+
+* https://ki.staszic.waw.pl/task.php?name=telekomunikacja
+[Implementacja](https://csacademy.com/code/fPUFSQBb/)
+
+* https://szkopul.edu.pl/problemset/problem/-fb7NxSJGXxkJ2Om5FvXzbil/site/?key=statement
+[Implementacja](https://csacademy.com/code/MzlALJef/)
+
+## Bellman-Ford
+
+* https://atcoder.jp/contests/abc137/tasks/abc137_e
+[Implementacja](https://csacademy.com/code/q35aTDGk/)
+
+## MST
+
+* https://pl.spoj.com/problems/SPIN_PL/
+[Implementacja](https://csacademy.com/code/tlmvPtCr/)
+
+## Mosty i punkty artykulacji
+
+* https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=251
+[Implementacja](https://github.com/mehranagh20/ACM-ICPC/blob/master/uva/315-Network/315-Network.cpp)
+
+## Floyd-Warshall
+
+* https://ki.staszic.waw.pl/task.php?name=wsie
+[Implementacja](https://csacademy.com/code/RqXqq6sB/)
+
+# TEORIA GIER 
+
+## Nim
+
+* https://pl.spoj.com/problems/AL_28_08/
+[Implementacja](https://csacademy.com/code/OSyNIq7P/)
+
+## Twierdzenie Sprague'a - Grundy'ego
+
+* https://pl.spoj.com/problems/AL_21_06/
+[Implementacja](https://csacademy.com/code/MmOOZl3j/)
