@@ -1,3 +1,4 @@
+***
 
 # POZIOM 1
 
@@ -57,8 +58,10 @@
 * https://main2.edu.pl/c/konkurs-podstaw-algorytmiki/p/roz/
 [Implementacja ](https://csacademy.com/code/p7bHpemw/)
 
+***
 
-**# POZIOM 2**
+# POZIOM 2
+
 ***
 
 # STRATEGIE PROJEKTOWANIA ALGORYTMÓW I
@@ -145,7 +148,10 @@
 * https://szkopul.edu.pl/problemset/problem/HdC38DC4WbFRlJT34uLpWE27/site/?key=statement
 [Implementacja](https://csacademy.com/code/QAQu0rJ9/)
 
-**# POZIOM 3**
+***
+
+# POZIOM 3
+
 ***
 # STRATEGIE PROJEKTOWANIA ALGORYTMÓW III
 
@@ -223,7 +229,10 @@
 * https://szkopul.edu.pl/problemset/problem/jgCcEjQu3kdpM4BmxA6GujfX/site/?key=statement
 [Implementacja](https://csacademy.com/code/TWHXO4dT/)
 
-**# POZIOM 4**
+***
+
+# POZIOM 4
+
 ***
 
 
