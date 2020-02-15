@@ -150,7 +150,7 @@
 
 # MATEMATYKA II
 
-## Dodatkowe zadania:
+## Dodatkowe zadania (implementacje na stronie):
 
 * https://atcoder.jp/contests/abc144/tasks/abc144_a
 * https://atcoder.jp/contests/abc145/tasks/abc145_a
