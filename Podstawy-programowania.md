@@ -49,5 +49,29 @@
 * https://szkopul.edu.pl/problemset/problem/n7MXeNBVwuM_79ZHn9e9SdBs/site/?key=statement
 [Implementacja](https://csacademy.com/code/V1fjxqum/)
 
+*** 
 
+# STL
 
+***
+
+* https://szkopul.edu.pl/problemset/problem/ERz8Uez5UFnNbPH2Jn965eZ3/site/?key=statement
+[Implementacja](https://csacademy.com/code/hJ4nB9vf/)
+
+* https://szkopul.edu.pl/problemset/problem/2X918LvUoYeAch6qzmkZgSd7/site/?key=statement
+[Implementacja](https://csacademy.com/code/Jupy9UyW/)
+
+* https://szkopul.edu.pl/problemset/problem/FVuqYonJc9mC7bcFV4uDhR1X/site/?key=statement
+[Implementacja](https://csacademy.com/code/L7w3dunU/)
+
+* https://szkopul.edu.pl/problemset/problem/zV6JlAPqiEOVAsuRQueIy0qk/site/?key=statement
+[Implementacja](https://csacademy.com/code/nQevbMUh/)
+
+* https://szkopul.edu.pl/problemset/problem/jWy6MZx--CDsGN20RnW86Bk0/site/?key=statement
+[Implementacja](https://csacademy.com/code/LTuCJfzJ/)
+
+* https://szkopul.edu.pl/problemset/problem/etq9wv3LqkC001rt-iedQSVQ/site/?key=statement
+[Implementacja](https://csacademy.com/code/RtT9666q/)
+
+* https://szkopul.edu.pl/problemset/problem/-TNLFds7PLgwavLlmo6kr3wY/site/?key=statement
+[Implementacja](https://csacademy.com/code/0guW0ZXW/)
