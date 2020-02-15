@@ -149,7 +149,8 @@
 [Implementacja](https://csacademy.com/code/QAQu0rJ9/)
 
 # MATEMATYKA II
-[Dodatkowe zadania]:
+
+## Dodatkowe zadania:
 
 * https://atcoder.jp/contests/abc144/tasks/abc144_a
 * https://atcoder.jp/contests/abc145/tasks/abc145_a
