@@ -2,6 +2,8 @@
 
 ## Programowanie dynamiczne
 
+https://atcoder.jp/contests/abc129/tasks/abc129_c
+
 https://ki.staszic.waw.pl/task.php?name=suma
 
 https://sio2.mimuw.edu.pl/c/przykladowe-zadania/p/fib/
